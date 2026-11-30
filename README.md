@@ -315,3 +315,7 @@ The separate Android APK workflow succeeded, but this is not equivalent to the f
 Project authorship and attribution: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 This attribution does not create a software license or override third-party job-listing, map, font, framework, or other asset rights.
+
+---
+
+**Ownership certificate:** [ZOP-2026-016](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-016) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
